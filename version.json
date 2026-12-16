@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "notes": "Cập nhật tối ưu",
+  "version": "1.2.3",
+  "notes": "Mo Server Mode 0.0.0.0 cho dieu khien tu xa qua Tailscale",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-ai/main/app-update.zip",
-  "updatedAt": "2026-12-15T23:01:25.269Z"
+  "updatedAt": "2026-12-16T10:01:24.632Z"
 }
